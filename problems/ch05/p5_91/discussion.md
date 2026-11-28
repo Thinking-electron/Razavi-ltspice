@@ -107,7 +107,7 @@ The model sets only I_S, β_F and V_AF, so it has no junction capacitances (CJE,
 
 1. **Think in phasors.** Magnitudes add in quadrature only when the quantities are 90° apart. Reactances of the same sign, such as C1 and the reflected C2, add directly.
 2. **r_o matters in a degenerated stage.** It reduces the effective degeneration by about r_o/(r_o + R_C), for both the gain and the reflected input impedance.
-3. **Be consistent with approximations.** Mixing them shifted C2 by 10%, and a 0.5% choice of g_m can flip a 2% decision. SPICE applies one model consistently, so it serves as the reference. Hand analysis shows which effect matters and in which direction.
+3. **Be consistent with approximations.** Mixing them shifted C2 by 10%, and a 0.5% choice of g_m can flip a 2% decision. SPICE applies one model consistently, so it serves as the reference, but it is only as good as its model (section 6) and its measurement setup (section 4; Problem 5.92). Hand analysis shows which effect matters and in which direction.
 4. **Coupled parts must be rechecked.** Each capacitor was chosen with the other assumed ideal. After the final choice, the low end of the band no longer meets either specification.
 
 ## References
