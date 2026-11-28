@@ -99,8 +99,8 @@ Half the gain is 31.095 − 6.021 = **25.075 dB**. That lies between step 7 (221
 ## Notes
 
 - **Open question:** what is the voltage gain of a degenerated CE stage with the Early effect included? The [discussion](discussion.md) derives it and checks it against the full model.
-- **Approximations are applied inconsistently** across the book: r_o, r_π and R_E are each neglected in some places and kept in others. A SPICE measurement comes from one consistent device model, so it makes a reliable reference. The discussion shows a concrete case: the hand estimate for C2 mixes approximations and ends up about 10% off.
-
+- **Approximations depend on the derivation.** Each formula in the book is exact under its own assumptions: for example, r_o is neglected in the degenerated-gain formula but kept in the output-resistance formula. Combining formulas from different sections mixes those assumptions. A SPICE measurement uses one device model consistently, so it makes a good reference, provided the test setup does not disturb the bias (Problem 5.92) and the model includes the effects that matter. The discussion shows a concrete case: the hand estimate for C2 mixes approximations and ends up about 10% off.
+  
 ## Files
 
 | File | Contents |
