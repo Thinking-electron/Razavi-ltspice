@@ -1,0 +1,11 @@
+# LTspice generated files
+*.raw
+*.op.raw
+*.log
+*.net
+*.fft
+*.tmp
+
+# OS
+Thumbs.db
+desktop.ini

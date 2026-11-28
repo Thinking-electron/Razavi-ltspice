@@ -1,0 +1,10 @@
+* Device models for SPICE problems in
+* B. Razavi, Fundamentals of Microelectronics, 2nd ed.
+
+* ---- BJT (Ch. 4-5) ----
+.model RZFOMnpn NPN(IS=5e-16 BF=100 VAF=5)
+.model RZFOMpnp PNP(IS=8e-16 BF=50  VAF=3.5)
+
+* ---- BJT with base charge storage, tau_F = 20 ps (Ch. 11-) ----
+.model RZFOMnpn_tf NPN(IS=5e-16 BF=100 VAF=5   TF=20p)
+.model RZFOMpnp_tf PNP(IS=8e-16 BF=50  VAF=3.5 TF=20p)
