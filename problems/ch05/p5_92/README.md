@@ -1,3 +1,5 @@
+# Hand analysis & LTspice simulation
+
 # Problem 5.92: Measuring output impedance
 
 > Predicting an output impedance of about 1 kΩ for the stage shown in Fig. 5.166, a student constructs the circuit depicted in Fig. 5.167, where V_X represents an ac source with zero dc value. Unfortunately, V_N/V_X is far from 0.5. Explain why.
